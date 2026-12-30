@@ -4,6 +4,8 @@ Click-to-call, a browser phone, incoming call popups, call logs and call recordi
 
 The module is free and has **no licence key**. It works while the CRM integration is active in your PingoLine package, and unlocks by itself when you turn it on.
 
+Pricing and setup guide: [PingoLine for Perfex CRM](https://pingoline.com/services/perfex-crm-call-integration)
+
 ## Features
 
 - **Click-to-call** from leads, customers and any phone number link in the CRM
