@@ -6,6 +6,10 @@ The module is free and has **no licence key**. It works while the CRM integratio
 
 Pricing and setup guide: [PingoLine for Perfex CRM](https://pingoline.com/services/perfex-crm-call-integration)
 
+বাংলা গাইড, ছবিসহ: [Perfex CRM-এ ক্লিক-টু-কল সেটআপ](https://pingoline.com/blog/perfex-crm-click-to-call-module-setup-guide-bangladesh)
+
+![Call logs, recordings and the incoming call popup](docs/call-logs.png)
+
 ## Features
 
 - **Click-to-call** from leads, customers and any phone number link in the CRM
@@ -30,6 +34,8 @@ Pricing and setup guide: [PingoLine for Perfex CRM](https://pingoline.com/servic
 3. In PingoLine open **Developer**, click **Add CRM key** and enter your CRM address. The webhook address is filled in for you.
 4. In Perfex open **PingoLine Calls > Settings & Extensions**. Paste the API key and the webhook secret, tick **Enable** and save.
 5. Choose a PingoLine extension for each staff member. Add the SIP username and password for anyone who will use the browser phone.
+
+![Connection settings and staff extensions](docs/settings.png)
 
 Call logs sync when Perfex's cron job runs, so make sure it is set up.
 
